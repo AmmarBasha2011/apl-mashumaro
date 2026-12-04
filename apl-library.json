@@ -1,0 +1,20 @@
+{
+  "name": "mashumaro",
+  "package": "mashumaro",
+  "version": "1.0.0",
+  "title": "مكتبة mashumaro — مكتبة mashumaro للغة APL للغة APL",
+  "description": "مكتبة mashumaro للغة APL. كلمات عربية للغة APL تلف حزمة mashumaro.",
+  "entry": "mashumaro_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mashumaro"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mashumaro"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mashumaro"
+}
